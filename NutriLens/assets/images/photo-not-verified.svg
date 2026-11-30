@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title description">
+  <title id="title">Food photo not verified</title>
+  <desc id="description">No verified photo is available for this snack yet.</desc>
+  <rect width="720" height="480" fill="#F7F3EF"/>
+  <rect x="34" y="34" width="652" height="412" rx="28" fill="#EDE5DF" stroke="#B9A49A" stroke-width="2"/>
+  <circle cx="360" cy="197" r="52" fill="#E8D8D5"/>
+  <path d="M336 215v-28l24-18 24 18v28h-17v-18h-14v18z" fill="#762F45"/>
+  <text x="360" y="295" fill="#292426" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" text-anchor="middle">Photo not verified</text>
+  <text x="360" y="329" fill="#762F45" font-family="Inter, Arial, sans-serif" font-size="17" text-anchor="middle">No unrelated image used</text>
+</svg>

@@ -1,0 +1,49 @@
+NutriLens photo assets
+======================
+
+These are local resized copies of Pexels stock photos. Pexels permits free use
+and modification; attribution is not required (https://www.pexels.com/license/).
+Photographer credits are included where identified from each Pexels download
+link. Images are illustrative and do not depict a specific packaged brand.
+
+potato-chips.jpg — Caleb Oquendo — https://www.pexels.com/photo/close-up-of-crispy-golden-potato-chips-34466116/
+banana-chips.jpg — Saveurs Secretes — https://www.pexels.com/photo/a-basket-of-dried-banana-chips-9191924/
+roasted-makhana.jpg — Pranjall Kumar — https://www.pexels.com/photo/popcorns-in-a-bowl-7051132/
+roasted-chickpeas.jpg — Engin Akyurt — https://www.pexels.com/photo/photo-of-roasted-chickpeas-10111848/
+samosa.jpg — Babu Kadri — https://www.pexels.com/photo/crispy-fried-samosas-on-white-paper-towel-37153389/
+instant-noodles.jpg — Nguyen Phuong — https://www.pexels.com/photo/close-up-of-curly-instant-noodles-39007274/
+popcorn.jpg — Hello Aesthe — https://www.pexels.com/photo/close-up-shot-of-popcorns-beside-a-vintage-video-recorder-8652476/
+cheese-puffs.jpg — Laura Oliveira — https://www.pexels.com/photo/elegant-plate-with-cheese-puffs-and-sauce-34474344/
+masala-peanuts.jpg — M. Saim Akin — https://www.pexels.com/photo/vibrant-orange-peanut-snack-close-up-40456064/
+salted-pretzels.jpg — Niferure — https://www.pexels.com/photo/close-up-of-pretzels-17411258/
+chocolate.jpg — Vie Studio — https://www.pexels.com/photo/chocolate-bar-on-white-paper-6167328/
+biscuits.jpg — Marcos Sanchez — https://www.pexels.com/photo/close-up-of-marie-biscuits-piled-together-31909870/
+mixed-nuts.jpg — Pexels contributor — https://www.pexels.com/search/nuts/
+fresh-fruit.jpg — Engin Akyurt — https://www.pexels.com/photo/grapes-apple-and-pineapple-on-brown-wicker-basket-3084068/
+banana.jpg — Pexels contributor — https://www.pexels.com/search/banana-fruit/
+dates.jpg — Pexels contributor — https://www.pexels.com/search/dates-fruit/
+sweet-potato.jpg — Pexels contributor — https://www.pexels.com/search/sweet-potato-baked/
+apple-peanut-butter.jpg — Idil Celikler — https://www.pexels.com/photo/healthy-breakfast-bowl-with-apples-and-peanut-butter-33489594/
+energy-bites.jpg — Deepa Gopinath — https://www.pexels.com/photo/overhead-shot-of-bliss-balls-6306540/
+ladoo.jpg — Jahra Treza — https://www.pexels.com/photo/delicious-indian-sweets-on-earthen-plate-40000022/
+strawberries.jpg — Pexels contributor — https://www.pexels.com/search/strawberries-bowl/
+yogurt-berries.jpg — Any Lane — https://www.pexels.com/photo/tasty-healthy-dessert-with-berries-served-on-pink-table-with-wooden-spoon-5945660/
+cola.jpg — David Guerrero — https://www.pexels.com/photo/close-up-photo-of-coca-cola-drink-15205136/
+iced-tea.jpg — Mallony Media — https://www.pexels.com/photo/a-clear-drinking-glass-with-brown-liquid-6176530/
+orange-juice.jpg — Rae Wallis — https://www.pexels.com/photo/orange-juice-in-clear-drinking-glass-14510445/
+coconut-water.jpg — Pexels contributor — https://www.pexels.com/search/coconut-water-glass/
+sparkling-water.jpg — Pexels contributor — https://www.pexels.com/search/sparkling-water-glass/
+lassi.jpg — Pexels contributor — https://www.pexels.com/search/lassi-drink/
+energy-drink.jpg — Pexels contributor — https://www.pexels.com/search/energy-drink-can/
+hummus-pita.jpg — Pexels contributor — https://www.pexels.com/search/hummus-pita/
+healthy-snack-bowl.jpg — Pexels contributor — https://www.pexels.com/search/healthy-snack-bowl/
+pretzels.jpg — Pexels contributor — https://www.pexels.com/search/pretzel/
+rice-crackers.jpg — Pexels contributor — https://www.pexels.com/photo/traditional-japanese-senbei-rice-crackers-in-glass-jars-35213746/
+tortilla-chips.jpg — Pexels contributor — https://www.pexels.com/search/potato-chips/
+edamame.jpg — Pexels contributor — https://www.pexels.com/search/roasted-edamame/
+
+photo-not-verified.svg is an intentional placeholder, not a stock photo.
+It is shown instead of an unrelated photo for snacks without a verified match:
+Kara Sev Mixture, Aloo Bhujia, Whole Wheat Khakhra, Roasted Soy Nuts, Seaweed
+Crisps, Chocolate Granola Bar, Peanut Chikki, Baked Soya Crisps, no-cook sprout
+chaat, and peanut butter banana toast.

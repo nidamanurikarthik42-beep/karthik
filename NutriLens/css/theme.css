@@ -1,0 +1,8 @@
+/* Finish shared palette styling and keep unverified photos transparent. */
+:focus-visible{outline:3px solid var(--taupe,#B9A49A);outline-offset:3px}
+.image-verification-note{position:absolute;z-index:2;top:10px;right:10px;padding:6px 9px;border:1px solid #B9A49A;border-radius:20px;background:#F7F3EF;color:#762F45;font-size:9px;font-weight:700}
+.snack-card-img img[src$="photo-not-verified.svg"],.nutrition-photo img[src$="photo-not-verified.svg"],.compare-food-card img[src$="photo-not-verified.svg"],.hack-card>img[src$="photo-not-verified.svg"]{object-fit:contain;background:#F7F3EF}
+.bar-fill.old,.chart-key .old-key{background:#E8D8D5}
+.bar-fill.new,.chart-key .new-key{background:#762F45}
+@media(max-width:600px){.dashboard-grid,.content-grid,.compare-content-grid{grid-template-columns:minmax(0,1fr)}.dashboard-grid>*,.content-grid>*,.compare-content-grid>*,.app-main .panel{min-width:0}}
+.hack-card{position:relative}
